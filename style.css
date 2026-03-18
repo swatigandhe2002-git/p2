@@ -2,6 +2,21 @@ body{
     background-color: aquamarine;
 
 }
+body p{
+       
+    align-content: center;
+    background-color: blue;
+    color: aliceblue;
+    display: block;
+    border-radius: 12px;
+    border-color: rgb(120, 39, 196) ;
+    margin: 10px;
+    padding: 10px;
+    border: 10px;
+    display: grid;
+  
+
+}
 h2{
     background-color: red;
     color: yellow;
